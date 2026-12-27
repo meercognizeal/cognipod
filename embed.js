@@ -1,0 +1,3 @@
+(function(){var s=document.currentScript,base="https://meercognizeal.github.io/cognipod/",f=document.createElement('iframe'),a=(s.getAttribute('data-accent')||'').replace('#','');
+f.src=base+'?embed=1'+(/^[0-9a-f]{6}$/i.test(a)?'&accent='+a:'');f.title="CogniPod podcast";f.allow='autoplay';f.style.cssText='width:100%;border:0;display:block;height:900px';s.parentNode.insertBefore(f,s);
+addEventListener('message',function(e){if(e.source===f.contentWindow&&e.data&&e.data.cognipod>0)f.style.height=Math.min(e.data.cognipod+4,60000)+'px'})})();

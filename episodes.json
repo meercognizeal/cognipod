@@ -1,5 +1,36 @@
 [
  {
+  "id": "ep-72fd17f56b53",
+  "title": "Skill Mix Failures and Rising Patient Safety Risks",
+  "summary": "Timpani regularly leaves inexperienced nurses unassisted and over-relies on float pools for critical shifts. These scheduling imbalances lead to severe burnout, increased patient safety hazards, and rising nurse turnover.",
+  "notes": "Timpani regularly leaves inexperienced nurses unassisted and over-relies on float pools for critical shifts. These scheduling imbalances lead to severe burnout, increased patient safety hazards, and rising nurse turnover.\n\nSide-stories drew on Wikipedia: Libby Zion Law (https://en.wikipedia.org/wiki/Libby_Zion_Law), London Ambulance Service (https://en.wikipedia.org/wiki/London_Ambulance_Service), Apis mellifera scutellata (https://en.wikipedia.org/wiki/Apis_mellifera_scutellata), July effect (https://en.wikipedia.org/wiki/July_effect)\n\nVoices in this show are AI generated. The host's voice is an AI version of his own, used with his permission.",
+  "file": "audio/003-skill-mix-failures-and-rising-patient-safety-risks-f56b53.mp3",
+  "bytes": 5616513,
+  "seconds": 348,
+  "date": 1798364195,
+  "number": 3,
+  "topic": "Health & Medicine",
+  "cohost": "Ava",
+  "related": [
+   {
+    "title": "Libby Zion Law",
+    "url": "https://en.wikipedia.org/wiki/Libby_Zion_Law"
+   },
+   {
+    "title": "London Ambulance Service",
+    "url": "https://en.wikipedia.org/wiki/London_Ambulance_Service"
+   },
+   {
+    "title": "Apis mellifera scutellata",
+    "url": "https://en.wikipedia.org/wiki/Apis_mellifera_scutellata"
+   },
+   {
+    "title": "July effect",
+    "url": "https://en.wikipedia.org/wiki/July_effect"
+   }
+  ]
+ },
+ {
   "id": "ep-bb98b22f55c8",
   "title": "How Algorithmic Schedules Centralize Hospital Staffing",
   "summary": "Timpani strips away nurse self-scheduling in favor of an algorithm managed by central off-site executives. The software promises balanced shift staffing but frequently miscalculates skill mix and workload demands.",
