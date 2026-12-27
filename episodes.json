@@ -1,5 +1,37 @@
 [
  {
+  "id": "ep-f42a2951b121",
+  "title": "Data Privacy Concerns and the Research Medical Case Study",
+  "summary": "Nurses voice alarms over undisclosed personal data usage and Palantir's wider security track record. Payroll analysis at Research Medical Center reveals spikes in excessive overtime and high turnover offsetting wage gains.",
+  "notes": "Nurses voice alarms over undisclosed personal data usage and Palantir's wider security track record. Payroll analysis at Research Medical Center reveals spikes in excessive overtime and high turnover offsetting wage gains.\n\nSide-stories drew on Wikipedia: Charles Bedaux (https://en.wikipedia.org/wiki/Charles_Bedaux), Lillian Moller Gilbreth (https://en.wikipedia.org/wiki/Lillian_Moller_Gilbreth), Task allocation and partitioning in social insects (https://en.wikipedia.org/wiki/Task_allocation_and_partitioning_in_social_insects), Watertown, Massachusetts (https://en.wikipedia.org/wiki/Watertown,_Massachusetts)\n\nVoices in this show are AI generated. The host's voice is an AI version of his own, used with his permission.",
+  "file": "audio/006-data-privacy-concerns-and-the-research-medical-cas-51b121.mp3",
+  "bytes": 6199155,
+  "seconds": 384,
+  "date": 1798408868,
+  "number": 6,
+  "topic": "Health & Medicine",
+  "sub": "Hospital Management",
+  "cohost": "Erin",
+  "related": [
+   {
+    "title": "Charles Bedaux",
+    "url": "https://en.wikipedia.org/wiki/Charles_Bedaux"
+   },
+   {
+    "title": "Lillian Moller Gilbreth",
+    "url": "https://en.wikipedia.org/wiki/Lillian_Moller_Gilbreth"
+   },
+   {
+    "title": "Task allocation and partitioning in social insects",
+    "url": "https://en.wikipedia.org/wiki/Task_allocation_and_partitioning_in_social_insects"
+   },
+   {
+    "title": "Watertown, Massachusetts",
+    "url": "https://en.wikipedia.org/wiki/Watertown,_Massachusetts"
+   }
+  ]
+ },
+ {
   "id": "ep-16fbc3570623",
   "title": "Palantir and HCA Bring AI Scheduling to Hospitals",
   "summary": "Tech giant Palantir partnered with HCA Healthcare to deploy Timpani, an automated nurse scheduling app. Initial reports from registered nurses reveal growing concerns over staffing shortages and patient safety.",
