@@ -1,5 +1,37 @@
 [
  {
+  "id": "ep-88712ec48f88",
+  "title": "Embedding AI Governance into Enterprise Bedrock",
+  "summary": "Enterprise leaders are realizing that AI governance must be built into core workflows rather than bolted on later. We explore how financial giants like Mastercard and JPMorganChase turn regulatory duty and customer trust into a scaling advantage.",
+  "notes": "Enterprise leaders are realizing that AI governance must be built into core workflows rather than bolted on later. We explore how financial giants like Mastercard and JPMorganChase turn regulatory duty and customer trust into a scaling advantage.\n\nSide-stories drew on Wikipedia: Poka-yoke (https://en.wikipedia.org/wiki/Poka-yoke), Trading curb (https://en.wikipedia.org/wiki/Trading_curb), Margaret Hamilton (software engineer) (https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)), Project Cybersyn (https://en.wikipedia.org/wiki/Project_Cybersyn)\n\nVoices in this show are AI generated. The host's voice is an AI version of his own, used with his permission.",
+  "file": "audio/008-embedding-ai-governance-into-enterprise-bedrock-c48f88.mp3",
+  "bytes": 6660572,
+  "seconds": 413,
+  "date": 1798441143,
+  "number": 8,
+  "topic": "Ai News",
+  "sub": "Ai Goveranace from MIT Labs",
+  "cohost": "Sophie",
+  "related": [
+   {
+    "title": "Poka-yoke",
+    "url": "https://en.wikipedia.org/wiki/Poka-yoke"
+   },
+   {
+    "title": "Trading curb",
+    "url": "https://en.wikipedia.org/wiki/Trading_curb"
+   },
+   {
+    "title": "Margaret Hamilton (software engineer)",
+    "url": "https://en.wikipedia.org/wiki/Margaret_Hamilton_(software_engineer)"
+   },
+   {
+    "title": "Project Cybersyn",
+    "url": "https://en.wikipedia.org/wiki/Project_Cybersyn"
+   }
+  ]
+ },
+ {
   "id": "ep-66889857201f",
   "title": "Applying Retail Just-In-Time Models to Healthcare",
   "summary": "HCA's shift toward predictive scheduling mimics retail labor tactics designed to minimize costs at the expense of capacity. Nurse survey data demonstrates how this strategy increases shift understaffing and daily workloads.",
