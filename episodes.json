@@ -41,8 +41,8 @@
   "seconds": 377,
   "date": 1798416205,
   "number": 7,
-  "topic": "",
-  "sub": "",
+  "topic": "Health & Medicine",
+  "sub": "Hospital Staffing",
   "cohost": "Michele",
   "related": []
  },
@@ -155,7 +155,7 @@
     "url": "https://en.wikipedia.org/wiki/July_effect"
    }
   ],
-  "sub": ""
+  "sub": "Hospital Staffing"
  },
  {
   "id": "ep-bb98b22f55c8",
@@ -167,8 +167,9 @@
   "seconds": 360,
   "date": 1798350069,
   "number": 2,
-  "sub": "",
-  "cohost": "Michele"
+  "sub": "Hospital Staffing",
+  "cohost": "Michele",
+  "topic": "Health & Medicine"
  },
  {
   "id": "ep-da35c32b0b37",
