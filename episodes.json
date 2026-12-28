@@ -1,5 +1,37 @@
 [
  {
+  "id": "ep-65f827e3db0a",
+  "title": "Solving the Volume, Variety, and Velocity AI Puzzle",
+  "summary": "Deploying modern AI introduces major operational hurdles across the sheer volume, variety, and velocity of deployed models. We examine how an enablement-first framework automates routine checks while keeping human judgment focused on complex risks.",
+  "notes": "Deploying modern AI introduces major operational hurdles across the sheer volume, variety, and velocity of deployed models. We examine how an enablement-first framework automates routine checks while keeping human judgment focused on complex risks.\n\nSide-stories drew on Wikipedia: Poka-yoke (https://en.wikipedia.org/wiki/Poka-yoke), Flight envelope protection (https://en.wikipedia.org/wiki/Flight_envelope_protection), Central tolerance (https://en.wikipedia.org/wiki/Central_tolerance), Herman Hollerith (https://en.wikipedia.org/wiki/Herman_Hollerith)\n\nVoices in this show are AI generated. The host's voice is an AI version of his own, used with his permission.",
+  "file": "audio/010-solving-the-volume-variety-and-velocity-ai-puzzle-e3db0a.mp3",
+  "bytes": 7212700,
+  "seconds": 447,
+  "date": 1798471299,
+  "number": 10,
+  "topic": "Ai News",
+  "sub": "Ai Goveranace from MIT Labs",
+  "cohost": "Erin",
+  "related": [
+   {
+    "title": "Poka-yoke",
+    "url": "https://en.wikipedia.org/wiki/Poka-yoke"
+   },
+   {
+    "title": "Flight envelope protection",
+    "url": "https://en.wikipedia.org/wiki/Flight_envelope_protection"
+   },
+   {
+    "title": "Central tolerance",
+    "url": "https://en.wikipedia.org/wiki/Central_tolerance"
+   },
+   {
+    "title": "Herman Hollerith",
+    "url": "https://en.wikipedia.org/wiki/Herman_Hollerith"
+   }
+  ]
+ },
+ {
   "id": "ep-211a5360a45e",
   "title": "Surveillance, Automated Demerits, and Software Errors",
   "summary": "Beyond scheduling, Timpani acts as a tracking tool that automatically issues disciplinary points for minor timekeeping infractions. Faulty census predictions and software glitches add administrative burdens and spur workforce discontent.",
