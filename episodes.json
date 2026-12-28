@@ -1,5 +1,37 @@
 [
  {
+  "id": "ep-211a5360a45e",
+  "title": "Surveillance, Automated Demerits, and Software Errors",
+  "summary": "Beyond scheduling, Timpani acts as a tracking tool that automatically issues disciplinary points for minor timekeeping infractions. Faulty census predictions and software glitches add administrative burdens and spur workforce discontent.",
+  "notes": "Beyond scheduling, Timpani acts as a tracking tool that automatically issues disciplinary points for minor timekeeping infractions. Faulty census predictions and software glitches add administrative burdens and spur workforce discontent.\n\nSide-stories drew on Wikipedia: British Post Office scandal (https://en.wikipedia.org/wiki/British_Post_Office_scandal), Charles Bedaux (https://en.wikipedia.org/wiki/Charles_Bedaux), Worker policing (https://en.wikipedia.org/wiki/Worker_policing), Robodebt scheme (https://en.wikipedia.org/wiki/Robodebt_scheme)\n\nVoices in this show are AI generated. The host's voice is an AI version of his own, used with his permission.",
+  "file": "audio/009-surveillance-automated-demerits-and-software-error-60a45e.mp3",
+  "bytes": 6612931,
+  "seconds": 410,
+  "date": 1798470341,
+  "number": 9,
+  "topic": "Health & Medicine",
+  "sub": "Hospital Management",
+  "cohost": "Michele",
+  "related": [
+   {
+    "title": "British Post Office scandal",
+    "url": "https://en.wikipedia.org/wiki/British_Post_Office_scandal"
+   },
+   {
+    "title": "Charles Bedaux",
+    "url": "https://en.wikipedia.org/wiki/Charles_Bedaux"
+   },
+   {
+    "title": "Worker policing",
+    "url": "https://en.wikipedia.org/wiki/Worker_policing"
+   },
+   {
+    "title": "Robodebt scheme",
+    "url": "https://en.wikipedia.org/wiki/Robodebt_scheme"
+   }
+  ]
+ },
+ {
   "id": "ep-88712ec48f88",
   "title": "Embedding AI Governance into Enterprise Bedrock",
   "summary": "Enterprise leaders are realizing that AI governance must be built into core workflows rather than bolted on later. We explore how financial giants like Mastercard and JPMorganChase turn regulatory duty and customer trust into a scaling advantage.",
