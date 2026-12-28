@@ -29,7 +29,8 @@
     "title": "Herman Hollerith",
     "url": "https://en.wikipedia.org/wiki/Herman_Hollerith"
    }
-  ]
+  ],
+  "host": "Meer"
  },
  {
   "id": "ep-211a5360a45e",
@@ -61,7 +62,8 @@
     "title": "Robodebt scheme",
     "url": "https://en.wikipedia.org/wiki/Robodebt_scheme"
    }
-  ]
+  ],
+  "host": "Meer"
  },
  {
   "id": "ep-88712ec48f88",
@@ -93,7 +95,8 @@
     "title": "Project Cybersyn",
     "url": "https://en.wikipedia.org/wiki/Project_Cybersyn"
    }
-  ]
+  ],
+  "host": "Meer"
  },
  {
   "id": "ep-66889857201f",
@@ -108,7 +111,8 @@
   "topic": "Health & Medicine",
   "sub": "Hospital Staffing",
   "cohost": "Michele",
-  "related": []
+  "related": [],
+  "host": "Meer"
  },
  {
   "id": "ep-f42a2951b121",
@@ -140,7 +144,8 @@
     "title": "Watertown, Massachusetts",
     "url": "https://en.wikipedia.org/wiki/Watertown,_Massachusetts"
    }
-  ]
+  ],
+  "host": "Meer"
  },
  {
   "id": "ep-16fbc3570623",
@@ -155,7 +160,8 @@
   "topic": "Health & Medicine",
   "sub": "Hospital Operations",
   "cohost": "Michele",
-  "related": []
+  "related": [],
+  "host": "Meer"
  },
  {
   "id": "ep-4b7fcf906746",
@@ -187,7 +193,8 @@
     "title": "Aggressive mimicry",
     "url": "https://en.wikipedia.org/wiki/Aggressive_mimicry"
    }
-  ]
+  ],
+  "host": "Meer"
  },
  {
   "id": "ep-72fd17f56b53",
@@ -219,7 +226,8 @@
     "url": "https://en.wikipedia.org/wiki/July_effect"
    }
   ],
-  "sub": "Hospital Staffing"
+  "sub": "Hospital Staffing",
+  "host": "Meer"
  },
  {
   "id": "ep-bb98b22f55c8",
@@ -233,7 +241,8 @@
   "number": 2,
   "sub": "Hospital Staffing",
   "cohost": "Michele",
-  "topic": "Health & Medicine"
+  "topic": "Health & Medicine",
+  "host": "Meer"
  },
  {
   "id": "ep-da35c32b0b37",
@@ -247,6 +256,7 @@
   "number": 1,
   "sub": "Force & Motion",
   "cohost": "Michele",
-  "topic": "Pure Science"
+  "topic": "Pure Science",
+  "host": "Meer"
  }
 ]
